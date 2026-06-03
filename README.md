@@ -1,18 +1,13 @@
 # N-free posets and orthomodularity — Lean 4 formalization
 
-This repository contains the machine-checked proofs accompanying the paper:
-
-> **[Paper title]**  
-> [Author(s)]  
-> [Journal / Conference, Year]
-
 All proofs are in [`Basic.lean`](Basic.lean).
 
 ## Main result
 
 The main theorem (`compatible_iff_no_weakN_no_X`) states that for a finite poset *P*,
 the incomparability orthoset of *P* is compatible if and only if *P* contains
-no weak N and no X (as defined in the paper).
+no weak N and no X (as defined in the paper). In addition, all the other
+theorems have been formalized.
 
 ## Checking the proofs
 
